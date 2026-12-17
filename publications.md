@@ -9,7 +9,9 @@ subtitle:
 
 ### In review
 
-<ol reversed start="136" class="pubs">
+<ol reversed start="137" class="pubs">
+
+<li><p> <sup>&#8224;</sup><u>Madurini Hall, J.</u>, Musgrave, S., Jansen, M., Kariyawasam Idippilige, T., Charvet, C., Newport, B R., Wynn, A., Krebber, D., Bittencourt, P., <b>De Kauwe, M. G.</b>, Jucker, T (2026) Extreme hot summers push newly planted UK woodlands to their ecophysiological limits. <i>In review</i>. </p></li>
 
 <li><p> Cheesman, A. W., Winter, K., Slot, M., Rifai, S., <b>De Kauwe, M. G.</b>, and Cernusak, L. A. (2026) Photosynthetic Acclimation Curbs Leaf-Level CO2 Stimulation in Tropical Trees. <i>In review</i>. </p></li>
 
